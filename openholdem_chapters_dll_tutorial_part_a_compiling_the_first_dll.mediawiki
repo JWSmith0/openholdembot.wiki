@@ -1,0 +1,92 @@
+<span id="compiling-the-first-dll"></span>
+= Compiling the first dll =
+
+This tutorial got written by VaDe for the Wiki (http://www.maxinmontreal.com/wiki/index.php5?title=Part_A:_Compiling_the_first_dll).
+
+<span id="step-1"></span>
+== Step 1 ==
+
+Download MSVSE 2008 here: http://www.microsoft.com/express/download/ - Install with custom settings; there is no need to change anything.
+
+<span id="step-2"></span>
+== Step 2 ==
+
+Create a new project: File -&gt; New -&gt; Project.
+
+[[guide001.png|image]]
+
+<span id="step-3"></span>
+== Step 3 ==
+
+Choose Win32 Project Application, you can choose any name/directory you want for your project, but I suggest you stick with OH-DLL and C:\Projects for this tutorial
+
+[[guide002.png|image]]
+
+<span id="step-4"></span>
+== Step 4 ==
+
+Don’t click the Finish button yet, but click on Next.
+
+[[guide003.png|image]]
+
+<span id="step-5"></span>
+== Step 5 ==
+
+Select DLL and Empty project on the following screen and click the Finish button now.
+
+[[guide004.png|image]]
+
+<span id="step-6"></span>
+== Step 6 ==
+
+Download and copy the attached files into the project folder, as you can see on the screen it should be C:\Projects\OH-DLL\OH-DLL. The files are available at the Wiki: http://www.maxinmontreal.com/wiki/index.php5?title=Image:OH-DLL.rar.
+
+[[guide006.png|image]]
+
+<span id="step-7"></span>
+== Step 7 ==
+
+* Open the Solution Explorer: View -&gt; Solution Explorer
+* Add the files to the project, select the Source File folder in the Solution Explorer -&gt; Add -&gt; Existing Item
+* Mark OH-DLL.cpp in your project folder and click add
+* Select the Header File folder and add the header file the same way
+
+[[guide005.png|image]]
+
+[[guide007.png|image]]
+
+[[guide008.png|image]]
+
+<span id="step-8"></span>
+== Step 8 ==
+
+* Now we need to change some options, right-click on the main tree OH-DLL, select Properties
+* Open the C/C++ tree, select General, select Additional Include Directories
+* Add the project folder here, c:\projects\oh-dll\oh-dll
+
+[[guide009.png|image]]
+
+[[guide010.png|image]]
+
+[[guide011.png|image]]
+
+<span id="step-9"></span>
+== Step 9 ==
+
+Select Precompiled Headers in the C/C++ tree and select Not Using Precompiled Headers.
+
+[[guide012.png|image]]
+
+<span id="step-10"></span>
+== Step 10 ==
+
+In the Linker tree under General you can change the destination of the dll Output File if you need.
+
+[[guide013.png|image]]
+
+<span id="step-11"></span>
+== Step 11 ==
+
+You are ready to compile the dll, click on Build -&gt; Build Solution or simply F7.
+
+[[guide014.png|image]]

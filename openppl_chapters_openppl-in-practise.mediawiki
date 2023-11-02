@@ -1,0 +1,9 @@
+<span id="openppl-in-practice"></span>
+= OpenPPL In Practice =
+
+* [[openppl_chapters_differences|Differences To Shanky-PPL]]
+* [[openppl_chapters_gecko_our_default_bot|Gecko, Our Default-Bot]]
+* [[openppl_chapters_other_demobots|Other Default-Bots]]
+* [[openppl_chapters_debugging_your_code|Debugging Your Code]]
+* [[openppl_chapters_openppl_in_practice|OpenPPL_In_Practice]]
+

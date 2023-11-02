@@ -1,0 +1,1909 @@
+<span id="starting-hand-ranking"></span>
+= Starting Hand Ranking =
+
+OpenHoldem uses a starting hand rank table that is based on the 2652 possible starting two card hands. The original discussion around these hand rankings was developed by Ray Bornert and can be found on the WinHoldem forum(http://forum.winholdem.net/wbb/viewtopic.php?t=94 and http://forum.winholdem.net/wbb/viewtopic.php?t=316). It lists for each possible number of opponents each possible starting hand from best to worst and shows the number of hands equal or better. This table is as follows:
+
+* number of opponents on the X axis (using f$prwin_number_of_oppoents to be flexible)
+* hand rank (1 is best) on the Y axis
+* *leading : deal probability less than 1/nplayersdealt *
+* trailing*: +50% probability all opponent hands are worse
+
+<span id="hand-rank-table"></span>
+== Hand Rank Table ==
+
+{|
+!align="center"| opponents
+!align="center"| 9
+!align="center"| 8
+!align="center"| 7
+!align="center"| 6
+!align="center"| 5
+!align="center"| 4
+!align="center"| 3
+!align="center"| 2
+!align="center"| 1
+|-
+|align="center"| 1
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|align="center"| *AAo* 12
+|-
+|align="center"| 2
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|align="center"| *KKo* 24
+|-
+|align="center"| 3
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|align="center"| *QQo* 36
+|-
+|align="center"| 4
+|align="center"| *AKs* 44
+|align="center"| *AKs* 44
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|align="center"| *JJo* 48
+|-
+|align="center"| 5
+|align="center"| *JJo* 56
+|align="center"| *JJo* 56
+|align="center"| *AKs* 56
+|align="center"| *AKs* 56
+|align="center"| *AKs* 56
+|align="center"| *TTo* 60
+|align="center"| *TTo* 60
+|align="center"| *TTo* 60
+|align="center"| *TTo* 60
+|-
+|align="center"| 6
+|align="center"| *AQs* 64
+|align="center"| *AQs* 64
+|align="center"| *AQs* 64
+|align="center"| *AQs* 64
+|align="center"| *TTo* 68
+|align="center"| *AKs* 68
+|align="center"| *99o* 72
+|align="center"| *99o* 72
+|align="center"| *99o* 72
+|-
+|align="center"| 7
+|align="center"| *KQs* 72
+|align="center"| *KQs* 72
+|align="center"| *KQs* 72
+|align="center"| *TTo* 76
+|align="center"| *AQs* 76
+|align="center"| *AQs* 76
+|align="center"| *AKs* 80
+|align="center"| *AKs* 80
+|align="center"| *88o* 84
+|-
+|align="center"| 8
+|align="center"| *AJs* 80
+|align="center"| *AJs* 80
+|align="center"| *TTo* 84
+|align="center"| *KQs* 84
+|align="center"| *KQs* 84
+|align="center"| *99o* 88
+|align="center"| *AQs* 88
+|align="center"| *88o* 92
+|align="center"| *AKs* 92
+|-
+|align="center"| 9
+|align="center"| *TTo* 92
+|align="center"| *TTo* 92
+|align="center"| *AJs* 92
+|align="center"| *AJs* 92
+|align="center"| *AKo* 108
+|align="center"| *KQs* 96
+|align="center"| *AKo* 112
+|align="center"| *AQs* 100
+|align="center"| *77o* 104
+|-
+|align="center"| 10
+|align="center"| *KJs* 100
+|align="center"| *AKo* 116
+|align="center"| *AKo* 116
+|align="center"| *AKo* 116
+|align="center"| *AJs* 116
+|align="center"| *AKo* 120
+|align="center"| *AJs* 120
+|align="center"| *AKo* 124
+|align="center"| *AQs* 112
+|-
+|align="center"| 11
+|align="center"| *AKo* 124
+|align="center"| *KJs* 124
+|align="center"| *KJs* 124
+|align="center"| *KJs* 124
+|align="center"| *99o* 128
+|align="center"| *AJs* 128
+|align="center"| *KQs* 128
+|align="center"| *AJs* 132
+|align="center"| *AKo* 136
+|-
+|align="center"| 12
+|align="center"| *ATs* 132
+|align="center"| *ATs* 132
+|align="center"| *ATs* 132
+|align="center"| *ATs* 132
+|align="center"| *KJs* 136
+|align="center"| *KJs* 136
+|align="center"| *88o* 140
+|align="center"| *77o* 144
+|align="center"| *AJs* 144
+|-
+|align="center"| 13
+|align="center"| *QJs* 140
+|align="center"| *QJs* 140
+|align="center"| *QJs* 140
+|align="center"| *QJs* 140
+|align="center"| *ATs* 144
+|align="center"| *ATs* 144
+|align="center"| *ATs* 148
+|align="center"| *KQs* 152
+|align="center"| *AQo* 168
+|-
+|align="center"| 14
+|align="center"| *KTs* 148
+|align="center"| *KTs* 148
+|align="center"| *KTs* 148
+|align="center"| *99o* 152
+|align="center"| *QJs* 152
+|align="center"| *AQo* 168
+|align="center"| *AQo* 172
+|align="center"| *ATs* 160
+|align="center"| *ATs* 176
+|-
+|align="center"| 15
+|align="center"| *QTs* 156
+|align="center"| *QTs* 156
+|align="center"| *99o* 160
+|align="center"| *KTs* 160
+|align="center"| *AQo* 176
+|align="center"| *88o* 180
+|align="center"| *KJs* 180
+|align="center"| *AQo* 184
+|align="center"| *66o* 188
+|-
+|align="center"| 16
+|align="center"| *JTs* 164
+|align="center"| *99o* 168
+|align="center"| *QTs* 168
+|align="center"| *AQo* 184
+|align="center"| *KTs* 184
+|align="center"| *QJs* 188
+|align="center"| *QJs* 188
+|align="center"| *KJs* 192
+|align="center"| *AJo* 212
+|-
+|align="center"| 17
+|align="center"| *99o* 176
+|align="center"| *JTs* 176
+|align="center"| *AQo* 192
+|align="center"| *QTs* 192
+|align="center"| *KQo* 208
+|align="center"| *KTs* 196
+|align="center"| *KTs* 196
+|align="center"| *AJo* 216
+|align="center"| *KQs* 220
+|-
+|align="center"| 18
+|align="center"| *AQo 200
+|align="center"| *AQo* 200
+|align="center"| *JTs* 200
+|align="center"| *JTs* 200
+|align="center"| *QTs* 216
+|align="center"| *KQo* 220
+|align="center"| *KQo* 220
+|align="center"| *KTs* 224
+|align="center"| *ATo* 244
+|-
+|align="center"| 19
+|align="center"| *A9s 208
+|align="center"| *KQo 224
+|align="center"| *KQo* 224
+|align="center"| *KQo* 224
+|align="center"| *88o* 228
+|align="center"| *QTs* 228
+|align="center"| *AJo* 244
+|align="center"| *KQo* 248
+|align="center"| *A9s* 252
+|-
+|align="center"| 20
+|align="center"| *KQo 232
+|align="center"| *A9s 232
+|align="center"| *A9s* 232
+|align="center"| *88o* 236
+|align="center"| *JTs* 236
+|align="center"| *AJo* 252
+|align="center"| *77o* 256
+|align="center"| *A9s* 256
+|align="center"| *KJs* 260
+|-
+|align="center"| 21
+|align="center"| *88o 244
+|align="center"| *88o 244
+|align="center"| *88o* 244
+|align="center"| *A9s* 244
+|align="center"| *AJo* 260
+|align="center"| *JTs* 260
+|align="center"| *QTs* 264
+|align="center"| *QJs* 264
+|align="center"| *A8s* 268
+|-
+|align="center"| 22
+|align="center"| *K9s 252
+|align="center"| *K9s 252
+|align="center"| *AJo 268
+|align="center"| *AJo* 268
+|align="center"| *A9s* 268
+|align="center"| *A9s* 268
+|align="center"| *A9s* 272
+|align="center"| *ATo* 288
+|align="center"| *KTs* 276
+|-
+|align="center"| 23
+|align="center"| *T9s 260
+|align="center"| *T9s 260
+|align="center"| *K9s 276
+|align="center"| *K9s* 276
+|align="center"| *KJo* 292
+|align="center"| *KJo* 292
+|align="center"| *ATo* 296
+|align="center"| *66o* 300
+|align="center"| *KQo* 300
+|-
+|align="center"| 24
+|align="center"| A8s 268
+|align="center"| *AJo 284
+|align="center"| *A8s 284
+|align="center"| *KJo 300
+|align="center"| *K9s* 300
+|align="center"| *77o* 304
+|align="center"| *JTs* 304
+|align="center"| *A8s* 308
+|align="center"| *55o* 312
+|-
+|align="center"| 25
+|align="center"| J9s 276
+|align="center"| *A8s 292
+|align="center"| *T9s 292
+|align="center"| *A8s 308
+|align="center"| *A8s* 308
+|align="center"| *ATo* 328
+|align="center"| *KJo* 328
+|align="center"| *KJo* 332
+|align="center"| *A7s* 320
+|-
+|align="center"| 26
+|align="center"| Q9s 284
+|align="center"| J9s 300
+|align="center"| *KJo 316
+|align="center"| *Q9s 316
+|align="center"| *QJo* 332
+|align="center"| *K9s* 336
+|align="center"| *A8s* 336
+|align="center"| *QTs* 340
+|align="center"| *A9o* 344
+|-
+|align="center"| 27
+|align="center"| 77o 296
+|align="center"| Q9s 308
+|align="center"| *Q9s 324
+|align="center"| *QJo 340
+|align="center"| *ATo 356
+|align="center"| *A8s* 344
+|align="center"| *K9s* 344
+|align="center"| *K9s* 348
+|align="center"| *KJo* 368
+|-
+|align="center"| 28
+|align="center"| AJo 320
+|align="center"| KJo 332
+|align="center"| J9s 332
+|align="center"| *T9s 348
+|align="center"| *77o 368
+|align="center"| *QJo* 368
+|align="center"| *QJo* 368
+|align="center"| *JTs* 356
+|align="center"| *QJs* 376
+|-
+|align="center"| 29
+|align="center"| A5s 328
+|align="center"| 77o 344
+|align="center"| QJo 356
+|align="center"| *J9s 356
+|align="center"| *Q9s 376
+|align="center"| *Q9s* 376
+|align="center"| *66o* 380
+|align="center"| *A7s* 364
+|align="center"| *K9s* 384
+|-
+|align="center"| 30
+|align="center"| A7s 336
+|align="center"| A5s 352
+|align="center"| 77o 368
+|align="center"| ATo 380
+|align="center"| *T9s 384
+|align="center"| *KTo* 400
+|align="center"| *KTo* 404
+|align="center"| *KTo* 388
+|align="center"| *KTo* 408
+|-
+|align="center"| 31
+|align="center"| A4s 344
+|align="center"| A7s 360
+|align="center"| A7s 376
+|align="center"| 77o 392
+|align="center"| *J9s 392
+|align="center"| *A7s* 408
+|align="center"| *A7s* 412
+|align="center"| *QJo* 412
+|align="center"| *A8o* 432
+|-
+|align="center"| 32
+|align="center"| KJo 368
+|align="center"| QJo 384
+|align="center"| A5s 384
+|align="center"| A7s 400
+|align="center"| *KTo 416
+|align="center"| *J9s* 416
+|align="center"| *Q9s* 420
+|align="center"| *A9o* 436
+|align="center"| *A6s* 440
+|-
+|align="center"| 33
+|align="center"| A3s 376
+|align="center"| A4s 392
+|align="center"| ATo 408
+|align="center"| KTo 424
+|align="center"| *A7s 424
+|align="center"| *T9s 424
+|align="center"| *QTo* 444
+|align="center"| *55o* 448
+|align="center"| *QTs* 448
+|-
+|align="center"| 34
+|align="center"| 66o 388
+|align="center"| A3s 400
+|align="center"| A4s 416
+|align="center"| A5s 432
+|align="center"| *A5s 432
+|align="center"| *QTo 448
+|align="center"| *J9s* 452
+|align="center"| *A5s* 456
+|align="center"| *A5s* 456
+|-
+|align="center"| 35
+|align="center"| A6s 396
+|align="center"| A6s 408
+|align="center"| KTo 440
+|align="center"| A4s 440
+|align="center"| QTo 456
+|align="center"| *A5s 456
+|align="center"| *A5s* 460
+|align="center"| *A6s* 464
+|align="center"| *A4s* 464
+|-
+|align="center"| 36
+|align="center"| QJo 420
+|align="center"| ATo 432
+|align="center"| A6s 448
+|align="center"| QTo 464
+|align="center"| JTo 480
+|align="center"| *66o 468
+|align="center"| *T9s* 468
+|align="center"| *Q9s* 472
+|align="center"| *A7o* 488
+|-
+|align="center"| 37
+|align="center"| K8s 428
+|align="center"| K8s 440
+|align="center"| K8s 456
+|align="center"| K8s 472
+|align="center"| K8s 488
+|align="center"| *JTo 492
+|align="center"| *A9o* 492
+|align="center"| *QTo* 496
+|align="center"| *QJo* 512
+|-
+|align="center"| 38
+|align="center"| A2s 436
+|align="center"| 66o 452
+|align="center"| A3s 464
+|align="center"| A6s 480
+|align="center"| A4s 496
+|align="center"| *A6s 500
+|align="center"| *A6s* 500
+|align="center"| *A8o* 520
+|align="center"| *K8s* 520
+|-
+|align="center"| 39
+|align="center"| T8s 444
+|align="center"| A2s 460
+|align="center"| JTo 488
+|align="center"| JTo 504
+|align="center"| A6s 504
+|align="center"| *K8s 508
+|align="center"| *JTo* 524
+|align="center"| *K8s* 528
+|align="center"| *A3s* 528
+|-
+|align="center"| 40
+|align="center"| 98s 452
+|align="center"| T8s 468
+|align="center"| QTo 512
+|align="center"| A3s 512
+|align="center"| 66o 516
+|align="center"| *A4s 516
+|align="center"| *K8s* 532
+|align="center"| *A4s* 536
+|align="center"| *K9o* 552
+|-
+|align="center"| 41
+|align="center"| J8s 460
+|align="center"| KTo 492
+|align="center"| 66o 524
+|align="center"| 66o 524
+|align="center"| A3s 524
+|align="center"| A9o 540
+|align="center"| *A4s* 540
+|align="center"| *J9s* 544
+|align="center"| *44o* 564
+|-
+|align="center"| 42
+|align="center"| ATo 484
+|align="center"| 98s 500
+|align="center"| T8s 532
+|align="center"| T8s 532
+|align="center"| Q8s 532
+|align="center"| A3s 548
+|align="center"| *55o 552
+|align="center"| *K9o* 568
+|align="center"| *Q9s* 572
+|-
+|align="center"| 43
+|align="center"| Q8s 492
+|align="center"| Q8s 508
+|align="center"| A2s 540
+|align="center"| Q8s 540
+|align="center"| T8s 540
+|align="center"| Q8s 556
+|align="center"| *A3s 560
+|align="center"| *A3s* 576
+|align="center"| *JTs* 580
+|-
+|align="center"| 44
+|align="center"| 55o 504
+|align="center"| J8s 516
+|align="center"| Q8s 548
+|align="center"| A2s 548
+|align="center"| K7s 548
+|align="center"| K7s 564
+|align="center"| *K7s 568
+|align="center"| *JTo* 600
+|align="center"| *QTo* 604
+|-
+|align="center"| 45
+|align="center"| K7s 512
+|align="center"| JTo 540
+|align="center"| 98s 556
+|align="center"| J8s 556
+|align="center"| J8s 556
+|align="center"| J8s 572
+|align="center"| *Q8s 576
+|align="center"| *K7s* 608
+|align="center"| *A6o* 628
+|-
+|align="center"| 46
+|align="center"| JTo 536
+|align="center"| QTo 564
+|align="center"| J8s 564
+|align="center"| K7s 564
+|align="center"| 98s 564
+|align="center"| T8s 580
+|align="center"| *A8o 600
+|align="center"| *A7o* 632
+|align="center"| *K7s* 636
+|-
+|align="center"| 47
+|align="center"| KTo 560
+|align="center"| K7s 572
+|align="center"| K7s 572
+|align="center"| 98s 572
+|align="center"| A2s 572
+|align="center"| A2s 588
+|align="center"| *K9o 624
+|align="center"| *T9s* 640
+|align="center"| *A5o* 660
+|-
+|align="center"| 48
+|align="center"| 44o 572
+|align="center"| 55o 584
+|align="center"| K6s 580
+|align="center"| K6s 580
+|align="center"| A9o 596
+|align="center"| 98s 596
+|align="center"| *J8s 632
+|align="center"| *Q8s* 648
+|align="center"| *A2s* 668
+|-
+|align="center"| 49
+|align="center"| 33o 584
+|align="center"| 87s 592
+|align="center"| 55o 592
+|align="center"| 55o 592
+|align="center"| K6s 604
+|align="center"| K9o 620
+|align="center"| *A2s 640
+|align="center"| *A2s* 656
+|align="center"| *K6s* 676
+|-
+|align="center"| 50
+|align="center"| 22o 596
+|align="center"| K6s 600
+|align="center"| 87s 600
+|align="center"| A9o 616
+|align="center"| K9o 628
+|align="center"| 55o 632
+|align="center"| *T8s 648
+|align="center"| *K6s* 664
+|align="center"| *A4o* 700
+|-
+|align="center"| 51
+|align="center"| QTo 620
+|align="center"| 44o 612
+|align="center"| K5s 608
+|align="center"| 87s 624
+|align="center"| 55o 640
+|align="center"| K6s 640
+|align="center"| *K6s 656
+|align="center"| *44o* 676
+|align="center"| *K8o* 724
+|-
+|align="center"| 52
+|align="center"| 87s 628
+|align="center"| 97s 620
+|align="center"| 97s 616
+|align="center"| K5s 632
+|align="center"| K5s 648
+|align="center"| A8o 664
+|align="center"| 98s 664
+|align="center"| *Q9o* 700
+|align="center"| *Q8s* 732
+|-
+|align="center"| 53
+|align="center"| K6s 636
+|align="center"| 33o 632
+|align="center"| 44o 628
+|align="center"| 97s 640
+|align="center"| 87s 656
+|align="center"| Q9o 688
+|align="center"| Q9o 688
+|align="center"| *A5o* 724
+|align="center"| *J9s* 740
+|-
+|align="center"| 54
+|align="center"| 97s 644
+|align="center"| 22o 644
+|align="center"| K4s 636
+|align="center"| Q7s 648
+|align="center"| Q7s 664
+|align="center"| K5s 696
+|align="center"| A7o 712
+|align="center"| *A6o* 748
+|align="center"| *A3o* 764
+|-
+|align="center"| 55
+|align="center"| K5s 652
+|align="center"| K5s 652
+|align="center"| T7s 644
+|align="center"| K4s 656
+|align="center"| A8o 688
+|align="center"| T9o 720
+|align="center"| K5s 720
+|align="center"| *J8s* 756
+|align="center"| *K5s* 772
+|-
+|align="center"| 56
+|align="center"| 76s 660
+|align="center"| T7s 660
+|align="center"| Q7s 652
+|align="center"| T7s 664
+|align="center"| Q9o 712
+|align="center"| Q7s 728
+|align="center"| J9o 744
+|align="center"| *K5s* 764
+|align="center"| *Q9o* 796
+|-
+|align="center"| 57
+|align="center"| T7s 668
+|align="center"| K4s 668
+|align="center"| J7s 660
+|align="center"| K9o 688
+|align="center"| T7s 720
+|align="center"| J9o 752
+|align="center"| T9o 768
+|align="center"| *K8o 788
+|align="center"| *JTo* 820
+|-
+|align="center"| 58
+|align="center"| K4s 676
+|align="center"| 76s 676
+|align="center"| K3s 668
+|align="center"| J7s 696
+|align="center"| 97s 728
+|align="center"| K4s 760
+|align="center"| Q7s 776
+|align="center"| *T8s 796
+|align="center"| *K7o* 844
+|-
+|align="center"| 59
+|align="center"| K3s 684
+|align="center"| Q7s 684
+|align="center"| A9o 692
+|align="center"| K3s 704
+|align="center"| K4s 736
+|align="center"| T7s 768
+|align="center"| A5o 800
+|align="center"| *A4o 820
+|align="center"| *A2o* 868
+|-
+|align="center"| 60
+|align="center"| Q7s 692
+|align="center"| K3s 692
+|align="center"| 76s 700
+|align="center"| T9o 728
+|align="center"| T9o 760
+|align="center"| J7s 776
+|align="center"| 44o 812
+|align="center"| *J9o 844
+|align="center"| *K4s* 876
+|-
+|align="center"| 61
+|align="center"| K2s 700
+|align="center"| J7s 700
+|align="center"| 33o 712
+|align="center"| 44o 740
+|align="center"| J7s 768
+|align="center"| 87s 784
+|align="center"| K4s 820
+|align="center"| *Q7s 852
+|align="center"| *33o* 888
+|-
+|align="center"| 62
+|align="center"| J7s 708
+|align="center"| K2s 708
+|align="center"| K2s 720
+|align="center"| Q6s 748
+|align="center"| J9o 792
+|align="center"| A7o 808
+|align="center"| A6o 844
+|align="center"| *K4s 860
+|align="center"| *Q7s* 896
+|-
+|align="center"| 63
+|align="center"| 86s 716
+|align="center"| 86s 716
+|align="center"| Q6s 728
+|align="center"| Q9o 772
+|align="center"| K3s 800
+|align="center"| 97s 816
+|align="center"| K8o 868
+|align="center"| *98s 868
+|align="center"| *K6o* 920
+|-
+|align="center"| 64
+|align="center"| 65s 724
+|align="center"| 65s 724
+|align="center"| 22o 740
+|align="center"| J9o 796
+|align="center"| Q6s 808
+|align="center"| Q6s 824
+|align="center"| J7s 876
+|align="center"| A3o 892
+|align="center"| *T9s* 928
+|-
+|align="center"| 65
+|align="center"| 54s 732
+|align="center"| Q6s 732
+|align="center"| K9o 764
+|align="center"| K2s 804
+|align="center"| 44o 820
+|align="center"| K3s 832
+|align="center"| Q6s 884
+|align="center"| K7o 916
+|align="center"| *J8s* 936
+|-
+|align="center"| 66
+|align="center"| Q6s 740
+|align="center"| 54s 740
+|align="center"| 86s 772
+|align="center"| 76s 812
+|align="center"| K2s 828
+|align="center"| 44o 844
+|align="center"| T7s 892
+|align="center"| T9o 940
+|align="center"| *K3s* 944
+|-
+|align="center"| 67
+|align="center"| 75s 748
+|align="center"| A9o 764
+|align="center"| T9o 796
+|align="center"| A8o 836
+|align="center"| 76s 836
+|align="center"| A5o 868
+|align="center"| 97s 900
+|align="center"| Q6s 948
+|align="center"| *Q8o* 968
+|-
+|align="center"| 68
+|align="center"| Q5s 756
+|align="center"| Q5s 772
+|align="center"| 65s 804
+|align="center"| 86s 844
+|align="center"| Q5s 844
+|align="center"| K8o 892
+|align="center"| 87s 908
+|align="center"| K3s 956
+|align="center"| *Q6s* 976
+|-
+|align="center"| 69
+|align="center"| 96s 764
+|align="center"| T9o 796
+|align="center"| Q5s 812
+|align="center"| Q5s 852
+|align="center"| A7o 868
+|align="center"| K2s 900
+|align="center"| K3s 916
+|align="center"| J7s 964
+|align="center"| *J9o* 1000
+|-
+|align="center"| 70
+|align="center"| Q4s 772
+|align="center"| 96s 804
+|align="center"| J9o 836
+|align="center"| 33o 864
+|align="center"| 86s 876
+|align="center"| Q5s 908
+|align="center"| A4o 940
+|align="center"| Q8o 988
+|align="center"| *K5o* 1024
+|-
+|align="center"| 71
+|align="center"| Q3s 780
+|align="center"| 75s 812
+|align="center"| Q9o 860
+|align="center"| 65s 872
+|align="center"| A5o 900
+|align="center"| A6o 932
+|align="center"| Q5s 948
+|align="center"| A2o 1012
+|align="center"| *K2s* 1032
+|-
+|align="center"| 72
+|align="center"| 64s 788
+|align="center"| Q4s 820
+|align="center"| 96s 868
+|align="center"| Q4s 880
+|align="center"| Q4s 908
+|align="center"| 76s 940
+|align="center"| K2s 956
+|align="center"| 33o 1024
+|align="center"| *Q5s* 1040
+|-
+|align="center"| 73
+|align="center"| T9o 812
+|align="center"| K9o 844
+|align="center"| 54s 876
+|align="center"| 96s 888
+|align="center"| 96s 916
+|align="center"| A4o 964
+|align="center"| Q8o 980
+|align="center"| K6o 1048
+|align="center"| *T8s* 1048
+|-
+|align="center"| 74
+|align="center"| Q2s 820
+|align="center"| J9o 868
+|align="center"| Q4s 884
+|align="center"| 22o 900
+|align="center"| T6s 924
+|align="center"| 86s 972
+|align="center"| K7o 1004
+|align="center"| Q5s 1056
+|align="center"| *J7s* 1056
+|-
+|align="center"| 75
+|align="center"| A9o 844
+|align="center"| Q3s 876
+|align="center"| A8o 908
+|align="center"| T6s 908
+|align="center"| 33o 936
+|align="center"| Q4s 980
+|align="center"| A3o 1028
+|align="center"| K2s 1064
+|align="center"| *K4o* 1080
+|-
+|align="center"| 76
+|align="center"| T6s 852
+|align="center"| 64s 884
+|align="center"| 75s 916
+|align="center"| Q3s 916
+|align="center"| K8o 960
+|align="center"| Q8o 1004
+|align="center"| J8o 1052
+|align="center"| T7s 1072
+|align="center"| *Q7o* 1104
+|-
+|align="center"| 77
+|align="center"| 53s 860
+|align="center"| T6s 892
+|align="center"| T6s 924
+|align="center"| A7o 940
+|align="center"| J6s 968
+|align="center"| J6s 1012
+|align="center"| Q4s 1060
+|align="center"| J8o 1096
+|align="center"| *T9o* 1128
+|-
+|align="center"| 78
+|align="center"| J6s 868
+|align="center"| Q9o 916
+|align="center"| Q3s 932
+|align="center"| J6s 948
+|align="center"| 65s 976
+|align="center"| T8o 1036
+|align="center"| T8o 1084
+|align="center"| 97s 1104
+|align="center"| *Q4s* 1136
+|-
+|align="center"| 79
+|align="center"| 85s 876
+|align="center"| Q2s 924
+|align="center"| J6s 940
+|align="center"| 75s 956
+|align="center"| Q3s 984
+|align="center"| T6s 1044
+|align="center"| J6s 1092
+|align="center"| 87s 1112
+|align="center"| *J8o* 1160
+|-
+|align="center"| 80
+|align="center"| J9o 900
+|align="center"| J6s 932
+|align="center"| Q2s 948
+|align="center"| 54s 964
+|align="center"| A6o 1008
+|align="center"| 96s 1052
+|align="center"| 76s 1100
+|align="center"| Q4s 1120
+|align="center"| *K3o* 1184
+|-
+|align="center"| 81
+|align="center"| K9o 924
+|align="center"| 85s 940
+|align="center"| 64s 956
+|align="center"| Q2s 972
+|align="center"| A4o 1032
+|align="center"| J8o 1076
+|align="center"| A2o 1124
+|align="center"| K5o 1144
+|align="center"| *22o* 1196
+|-
+|align="center"| 82
+|align="center"| 43s 932
+|align="center"| 53s 948
+|align="center"| 85s 964
+|align="center"| A5o 996
+|align="center"| T8o 1056
+|align="center"| A3o 1100
+|align="center"| 98o 1148
+|align="center"| T8o 1168
+|align="center"| *Q6o* 1220
+|-
+|align="center"| 83
+|align="center"| J5s 940
+|align="center"| A8o 972
+|align="center"| J5s 972
+|align="center"| J5s 1004
+|align="center"| J5s 1064
+|align="center"| K7o 1124
+|align="center"| 33o 1160
+|align="center"| J6s 1176
+|align="center"| *Q3s* 1228
+|-
+|align="center"| 84
+|align="center"| Q9o 964
+|align="center"| J5s 980
+|align="center"| 53s 980
+|align="center"| K8o 1028
+|align="center"| Q8o 1088
+|align="center"| Q3s 1132
+|align="center"| K6o 1184
+|align="center"| Q3s 1184
+|align="center"| *98s* 1236
+|-
+|align="center"| 85
+|align="center"| 74s 972
+|align="center"| J4s 988
+|align="center"| A7o 1004
+|align="center"| 85s 1036
+|align="center"| Q2s 1096
+|align="center"| 98o 1156
+|align="center"| T6s 1192
+|align="center"| Q7o 1208
+|align="center"| *T7s* 1244
+|-
+|align="center"| 86
+|align="center"| J4s 980
+|align="center"| 74s 996
+|align="center"| J4s 1012
+|align="center"| 64s 1044
+|align="center"| 75s 1104
+|align="center"| 33o 1168
+|align="center"| 86s 1200
+|align="center"| 98o 1232
+|align="center"| *J6s* 1252
+|-
+|align="center"| 87
+|align="center"| J3s 988
+|align="center"| 43s 1004
+|align="center"| A5o 1036
+|align="center"| A4o 1068
+|align="center"| J8o 1128
+|align="center"| J5s 1176
+|align="center"| 96s 1208
+|align="center"| K4o 1256
+|align="center"| *K2o* 1276
+|-
+|align="center"| 88
+|align="center"| J2s 996
+|align="center"| J3s 1012
+|align="center"| J3s 1044
+|align="center"| T8o 1092
+|align="center"| 98o 1152
+|align="center"| 65s 1184
+|align="center"| Q3s 1216
+|align="center"| T6s 1264
+|align="center"| *Q2s* 1284
+|-
+|align="center"| 89
+|align="center"| 95s 1004
+|align="center"| 95s 1020
+|align="center"| 95s 1052
+|align="center"| J4s 1100
+|align="center"| 54s 1160
+|align="center"| Q2s 1192
+|align="center"| J5s 1224
+|align="center"| J5s 1272
+|align="center"| *Q5o* 1308
+|-
+|align="center"| 90
+|align="center"| 63s 1012
+|align="center"| J2s 1028
+|align="center"| 74s 1060
+|align="center"| A6o 1124
+|align="center"| 22o 1172
+|align="center"| A2o 1216
+|align="center"| Q2s 1232
+|align="center"| Q2s 1280
+|align="center"| *J5s* 1316
+|-
+|align="center"| 91
+|align="center"| A8o 1036
+|align="center"| 63s 1036
+|align="center"| T8o 1084
+|align="center"| 98o 1148
+|align="center"| A3o 1196
+|align="center"| 75s 1224
+|align="center"| K5o 1256
+|align="center"| 96s 1288
+|align="center"| T8o 1340
+|-
+|align="center"| 92
+|align="center"| T5s 1044
+|align="center"| T5s 1044
+|align="center"| J2s 1092
+|align="center"| Q8o 1172
+|align="center"| K7o 1220
+|align="center"| J4s 1232
+|align="center"| J4s 1264
+|align="center"| Q6o 1312
+|align="center"| J7o 1364
+|-
+|align="center"| 93
+|align="center"| 52s 1052
+|align="center"| A5o 1068
+|align="center"| 43s 1100
+|align="center"| J8o 1196
+|align="center"| J4s 1228
+|align="center"| K6o 1256
+|align="center"| 65s 1272
+|align="center"| 76s 1320
+|align="center"| Q4o 1388
+|-
+|align="center"| 94
+|align="center"| 42s 1060
+|align="center"| A7o 1092
+|align="center"| A4o 1124
+|align="center"| J3s 1204
+|align="center"| 85s 1236
+|align="center"| 85s 1264
+|align="center"| Q7o 1296
+|align="center"| 86s 1328
+|align="center"| 97s 1396
+|-
+|align="center"| 95
+|align="center"| T4s 1068
+|align="center"| T8o 1116
+|align="center"| K8o 1148
+|align="center"| 53s 1212
+|align="center"| J3s 1244
+|align="center"| 54s 1272
+|align="center"| 75s 1304
+|align="center"| J7o 1352
+|align="center"| J4s 1404
+|-
+|align="center"| 96
+|align="center"| T3s 1076
+|align="center"| T4s 1124
+|align="center"| T5s 1156
+|align="center"| A3o 1236
+|align="center"| 64s 1252
+|align="center"| J3s 1280
+|align="center"| J7o 1328
+|align="center"| 22o 1364
+|align="center"| T6s 1412
+|-
+|align="center"| 97
+|align="center"| 84s 1084
+|align="center"| 98o 1148
+|align="center"| 98o 1180
+|align="center"| 95s 1244
+|align="center"| 95s 1260
+|align="center"| 22o 1292
+|align="center"| J3s 1336
+|align="center"| K3o 1388
+|align="center"| J3s 1420
+|-
+|align="center"| 98
+|align="center"| 98o 1108
+|align="center"| T3s 1156
+|align="center"| J8o 1204
+|align="center"| J2s 1252
+|align="center"| A2o 1284
+|align="center"| T5s 1300
+|align="center"| 85s 1344
+|align="center"| J4s 1396
+|align="center"| Q3o 1444
+|-
+|align="center"| 99
+|align="center"| T2s 1116
+|align="center"| 84s 1164
+|align="center"| T4s 1212
+|align="center"| T5s 1260
+|align="center"| T5s 1292
+|align="center"| 95s 1308
+|align="center"| K4o 1368
+|align="center"| T7o 1420
+|align="center"| 98o 1468
+|-
+|align="center"| 100
+|align="center"| A5o 1140
+|align="center"| 52s 1172
+|align="center"| 63s 1220
+|align="center"| 74s 1268
+|align="center"| J2s 1300
+|align="center"| J2s 1316
+|align="center"| T7o 1392
+|align="center"| Q5o 1444
+|align="center"| T7o 1492
+|-
+|align="center"| 101
+|align="center"| T8o 1164
+|align="center"| A4o 1196
+|align="center"| A6o 1244
+|align="center"| K7o 1292
+|align="center"| K6o 1324
+|align="center"| 64s 1324
+|align="center"| T5s 1400
+|align="center"| J3s 1452
+|align="center"| J6o 1516
+|-
+|align="center"| 102
+|align="center"| A7o 1188
+|align="center"| T2s 1204
+|align="center"| A3o 1268
+|align="center"| T4s 1300
+|align="center"| T4s 1332
+|align="center"| K5o 1348
+|align="center"| 95s 1408
+|align="center"| K2o 1476
+|align="center"| 87s 1524
+|-
+|align="center"| 103
+|align="center"| 73s 1196
+|align="center"| 42s 1212
+|align="center"| Q8o 1292
+|align="center"| 43s 1308
+|align="center"| 53s 1340
+|align="center"| Q7o 1372
+|align="center"| 97o 1432
+|align="center"| T5s 1484
+|align="center"| J2s 1532
+|-
+|align="center"| 104
+|align="center"| 32s 1204
+|align="center"| K8o 1236
+|align="center"| T3s 1300
+|align="center"| A2o 1332
+|align="center"| 74s 1348
+|align="center"| 87o 1396
+|align="center"| 87o 1456
+|align="center"| 97o 1508
+|align="center"| 96s 1540
+|-
+|align="center"| 105
+|align="center"| A4o 1228
+|align="center"| A3o 1260
+|align="center"| 84s 1308
+|align="center"| T3s 1340
+|align="center"| 87o 1372
+|align="center"| T4s 1404
+|align="center"| 22o 1468
+|align="center"| 87o 1532
+|align="center"| Q2o 1564
+|-
+|align="center"| 106
+|align="center"| 94s 1236
+|align="center"| J8o 1284
+|align="center"| T2s 1316
+|align="center"| 84s 1348
+|align="center"| T3s 1380
+|align="center"| T7o 1428
+|align="center"| Q6o 1492
+|align="center"| 65s 1540
+|align="center"| J5o 1588
+|-
+|align="center"| 107
+|align="center"| 93s 1244
+|align="center"| A6o 1308
+|align="center"| 52s 1324
+|align="center"| 63s 1356
+|align="center"| 97o 1404
+|align="center"| J7o 1452
+|align="center"| J2s 1500
+|align="center"| J2s 1548
+|align="center"| T5s 1596
+|-
+|align="center"| 108
+|align="center"| 62s 1252
+|align="center"| 73s 1316
+|align="center"| A2o 1348
+|align="center"| T2s 1364
+|align="center"| 43s 1412
+|align="center"| 97o 1476
+|align="center"| 54s 1508
+|align="center"| 95s 1556
+|align="center"| T4s 1604
+|-
+|align="center"| 109
+|align="center"| A3o 1276
+|align="center"| Q8o 1340
+|align="center"| K7o 1372
+|align="center"| 87o 1388
+|align="center"| T7o 1436
+|align="center"| 74s 1484
+|align="center"| T4s 1516
+|align="center"| 75s 1564
+|align="center"| 97o 1628
+|-
+|align="center"| 110
+|align="center"| K8o 1300
+|align="center"| 94s 1348
+|align="center"| 42s 1380
+|align="center"| K6o 1412
+|align="center"| T2s 1444
+|align="center"| K4o 1508
+|align="center"| K3o 1540
+|align="center"| Q4o 1588
+|align="center"| J4o 1652
+|-
+|align="center"| 111
+|align="center"| J8o 1324
+|align="center"| 32s 1356
+|align="center"| 87o 1404
+|align="center"| 52s 1420
+|align="center"| 84s 1452
+|align="center"| T3s 1516
+|align="center"| 64s 1548
+|align="center"| T4s 1596
+|align="center"| T6o 1676
+|-
+|align="center"| 112
+|align="center"| 92s 1332
+|align="center"| 93s 1364
+|align="center"| 94s 1412
+|align="center"| 94s 1428
+|align="center"| K5o 1476
+|align="center"| 53s 1524
+|align="center"| Q5o 1572
+|align="center"| 85s 1604
+|align="center"| 86s 1684
+|-
+|align="center"| 113
+|align="center"| A6o 1356
+|align="center"| A2o 1388
+|align="center"| 73s 1420
+|align="center"| 97o 1452
+|align="center"| Q7o 1500
+|align="center"| Q6o 1548
+|align="center"| T3s 1580
+|align="center"| J6o 1628
+|align="center"| 95s 1692
+|-
+|align="center"| 114
+|align="center"| 87o 1380
+|align="center"| 87o 1412
+|align="center"| 93s 1428
+|align="center"| 93s 1460
+|align="center"| 63s 1508
+|align="center"| 84s 1556
+|align="center"| K2o 1604
+|align="center"| T3s 1636
+|align="center"| T3s 1700
+|-
+|align="center"| 115
+|align="center"| Q8o 1404
+|align="center"| 92s 1420
+|align="center"| 92s 1436
+|align="center"| 73s 1468
+|align="center"| J7o 1532
+|align="center"| T2s 1564
+|align="center"| 74s 1612
+|align="center"| Q3o 1660
+|align="center"| J3o 1724
+|-
+|align="center"| 116
+|align="center"| 83s 1412
+|align="center"| 62s 1428
+|align="center"| 32s 1444
+|align="center"| 42s 1476
+|align="center"| 94s 1540
+|align="center"| K3o 1588
+|align="center"| 84s 1620
+|align="center"| 54s 1668
+|align="center"| 76s 1732
+|-
+|align="center"| 117
+|align="center"| A2o 1436
+|align="center"| K7o 1452
+|align="center"| 97o 1468
+|align="center"| T7o 1500
+|align="center"| K4o 1564
+|align="center"| 94s 1596
+|align="center"| T2s 1628
+|align="center"| T6o 1692
+|align="center"| 87o 1756
+|-
+|align="center"| 118
+|align="center"| 82s 1444
+|align="center"| 83s 1460
+|align="center"| K6o 1492
+|align="center"| K5o 1524
+|align="center"| 93s 1572
+|align="center"| 43s 1604
+|align="center"| 76o 1652
+|align="center"| J5o 1716
+|align="center"| T2s 1764
+|-
+|align="center"| 119
+|align="center"| 97o 1468
+|align="center"| 97o 1484
+|align="center"| 62s 1500
+|align="center"| 92s 1532
+|align="center"| 52s 1580
+|align="center"| 63s 1612
+|align="center"| Q4o 1676
+|align="center"| T2s 1724
+|align="center"| 96o 1788
+|-
+|align="center"| 120
+|align="center"| 72s 1476
+|align="center"| 82s 1492
+|align="center"| 83s 1508
+|align="center"| Q7o 1556
+|align="center"| 73s 1588
+|align="center"| 76o 1636
+|align="center"| 94s 1684
+|align="center"| 96o 1748
+|align="center"| J2o 1812
+|-
+|align="center"| 121
+|align="center"| K7o 1500
+|align="center"| 76o 1516
+|align="center"| T7o 1532
+|align="center"| J7o 1580
+|align="center"| Q6o 1612
+|align="center"| Q5o 1660
+|align="center"| 53s 1692
+|align="center"| 64s 1756
+|align="center"| 85s 1820
+|-
+|align="center"| 122
+|align="center"| 76o 1524
+|align="center"| 72s 1524
+|align="center"| 82s 1540
+|align="center"| 32s 1588
+|align="center"| 76o 1636
+|align="center"| 93s 1668
+|align="center"| J6o 1716
+|align="center"| 86o 1780
+|align="center"| T5o 1844
+|-
+|align="center"| 123
+|align="center"| T7o 1548
+|align="center"| K6o 1548
+|align="center"| 76o 1564
+|align="center"| 76o 1612
+|align="center"| 92s 1644
+|align="center"| K2o 1692
+|align="center"| T6o 1740
+|align="center"| 76o 1804
+|align="center"| 94s 1852
+|-
+|align="center"| 124
+|align="center"| 65o 1572
+|align="center"| T7o 1572
+|align="center"| K5o 1588
+|align="center"| 83s 1620
+|align="center"| K3o 1668
+|align="center"| 86o 1716
+|align="center"| 86o 1764
+|align="center"| Q2o 1828
+|align="center"| T4o 1876
+|-
+|align="center"| 125
+|align="center"| K6o 1596
+|align="center"| 65o 1596
+|align="center"| J7o 1612
+|align="center"| 62s 1628
+|align="center"| 42s 1676
+|align="center"| 92s 1724
+|align="center"| 96o 1788
+|align="center"| 94s 1836
+|align="center"| 75s 1884
+|-
+|align="center"| 126
+|align="center"| 86o 1620
+|align="center"| K5o 1620
+|align="center"| 72s 1620
+|align="center"| K4o 1652
+|align="center"| 86o 1700
+|align="center"| 73s 1732
+|align="center"| 93s 1796
+|align="center"| 74s 1844
+|align="center"| 93s 1892
+|-
+|align="center"| 127
+|align="center"| 54o 1644
+|align="center"| 86o 1644
+|align="center"| Q7o 1644
+|align="center"| 82s 1660
+|align="center"| 83s 1708
+|align="center"| 96o 1756
+|align="center"| Q3o 1820
+|align="center"| 84s 1852
+|align="center"| 86o 1916
+|-
+|align="center"| 128
+|align="center"| K5o 1668
+|align="center"| J7o 1668
+|align="center"| K4o 1668
+|align="center"| 86o 1684
+|align="center"| K2o 1732
+|align="center"| 52s 1764
+|align="center"| 63s 1828
+|align="center"| J4o 1876
+|align="center"| 65s 1924
+|-
+|align="center"| 129
+|align="center"| J7o 1692
+|align="center"| 54o 1692
+|align="center"| 86o 1692
+|align="center"| Q6o 1708
+|align="center"| Q5o 1756
+|align="center"| Q4o 1788
+|align="center"| 43s 1836
+|align="center"| 93s 1884
+|align="center"| 95o 1948
+|-
+|align="center"| 130
+|align="center"| Q7o 1716
+|align="center"| Q7o 1716
+|align="center"| 65o 1716
+|align="center"| K3o 1732
+|align="center"| 82s 1764
+|align="center"| J6o 1812
+|align="center"| J5o 1860
+|align="center"| 53s 1892
+|align="center"| T3o 1972
+|-
+|align="center"| 131
+|align="center"| 75o 1740
+|align="center"| K4o 1740
+|align="center"| K3o 1740
+|align="center"| 72s 1740
+|align="center"| 62s 1772
+|align="center"| T6o 1836
+|align="center"| 92s 1868
+|align="center"| J3o 1916
+|align="center"| 84s 1980
+|-
+|align="center"| 132
+|align="center"| K4o 1764
+|align="center"| K3o 1764
+|align="center"| Q6o 1764
+|align="center"| K2o 1764
+|align="center"| 32s 1780
+|align="center"| 83s 1844
+|align="center"| 73s 1876
+|align="center"| 92s 1924
+|align="center"| 92s 1988
+|-
+|align="center"| 133
+|align="center"| K3o 1788
+|align="center"| 75o 1788
+|align="center"| K2o 1788
+|align="center"| 65o 1788
+|align="center"| 96o 1804
+|align="center"| 42s 1852
+|align="center"| Q2o 1900
+|align="center"| T5o 1948
+|align="center"| 76o 2012
+|-
+|align="center"| 134
+|align="center"| 96o 1812
+|align="center"| K2o 1812
+|align="center"| 54o 1812
+|align="center"| 96o 1812
+|align="center"| 65o 1828
+|align="center"| 65o 1876
+|align="center"| 65o 1924
+|align="center"| 63s 1956
+|align="center"| T2o 2036
+|-
+|align="center"| 135
+|align="center"| 64o 1836
+|align="center"| Q6o 1836
+|align="center"| 96o 1836
+|align="center"| Q5o 1836
+|align="center"| T6o 1852
+|align="center"| 82s 1884
+|align="center"| 83s 1932
+|align="center"| 65o 1980
+|align="center"| 74s 2044
+|-
+|align="center"| 136
+|align="center"| K2o 1860
+|align="center"| 96o 1860
+|align="center"| 75o 1860
+|align="center"| 54o 1860
+|align="center"| Q4o 1876
+|align="center"| Q3o 1908
+|align="center"| J4o 1956
+|align="center"| 73s 1988
+|align="center"| 85o 2068
+|-
+|align="center"| 137
+|align="center"| 53o 1884
+|align="center"| 64o 1884
+|align="center"| Q5o 1884
+|align="center"| T6o 1884
+|align="center"| J6o 1900
+|align="center"| J5o 1932
+|align="center"| 52s 1964
+|align="center"| 43s 1996
+|align="center"| 54s 2076
+|-
+|align="center"| 138
+|align="center"| Q6o 1908
+|align="center"| Q5o 1908
+|align="center"| T6o 1908
+|align="center"| 75o 1908
+|align="center"| 72s 1908
+|align="center"| 62s 1940
+|align="center"| 75o 1988
+|align="center"| 95o 2020
+|align="center"| 64s 2084
+|-
+|align="center"| 139
+|align="center"| 85o 1932
+|align="center"| T6o 1932
+|align="center"| Q4o 1932
+|align="center"| Q4o 1932
+|align="center"| 75o 1932
+|align="center"| 75o 1964
+|align="center"| 82s 1996
+|align="center"| 75o 2044
+|align="center"| 83s 2092
+|-
+|align="center"| 140
+|align="center"| T6o 1956
+|align="center"| 53o 1956
+|align="center"| 64o 1956
+|align="center"| J6o 1956
+|align="center"| Q3o 1956
+|align="center"| 32s 1972
+|align="center"| 85o 2020
+|align="center"| 83s 2052
+|align="center"| 94o 2116
+|-
+|align="center"| 141
+|align="center"| Q5o 1980
+|align="center"| Q4o 1980
+|align="center"| J6o 1980
+|align="center"| Q3o 1980
+|align="center"| 54o 1980
+|align="center"| Q2o 1996
+|align="center"| 42s 2028
+|align="center"| J2o 2076
+|align="center"| 75o 2140
+|-
+|align="center"| 142
+|align="center"| 43o 2004
+|align="center"| 85o 2004
+|align="center"| Q3o 2004
+|align="center"| Q2o 2004
+|align="center"| J5o 2004
+|align="center"| 72s 2004
+|align="center"| J3o 2052
+|align="center"| 85o 2100
+|align="center"| 82s 2148
+|-
+|align="center"| 143
+|align="center"| Q4o 2028
+|align="center"| J6o 2028
+|align="center"| 85o 2028
+|align="center"| 85o 2028
+|align="center"| Q2o 2028
+|align="center"| J4o 2028
+|align="center"| T5o 2076
+|align="center"| T4o 2124
+|align="center"| 93o 2172
+|-
+|align="center"| 144
+|align="center"| Q3o 2052
+|align="center"| Q3o 2052
+|align="center"| 53o 2052
+|align="center"| 64o 2052
+|align="center"| 85o 2052
+|align="center"| 54o 2052
+|align="center"| 62s 2084
+|align="center"| 82s 2132
+|align="center"| 73s 2180
+|-
+|align="center"| 145
+|align="center"| 74o 2076
+|align="center"| Q2o 2076
+|align="center"| Q2o 2076
+|align="center"| J5o 2076
+|align="center"| J4o 2076
+|align="center"| 85o 2076
+|align="center"| 95o 2108
+|align="center"| 52s 2140
+|align="center"| 65o 2204
+|-
+|align="center"| 146
+|align="center"| Q2o 2100
+|align="center"| 43o 2100
+|align="center"| J5o 2100
+|align="center"| 53o 2100
+|align="center"| 64o 2100
+|align="center"| 95o 2100
+|align="center"| 54o 2132
+|align="center"| T3o 2164
+|align="center"| 53s 2212
+|-
+|align="center"| 147
+|align="center"| J6o 2124
+|align="center"| 74o 2124
+|align="center"| 74o 2124
+|align="center"| J4o 2124
+|align="center"| 95o 2124
+|align="center"| T5o 2124
+|align="center"| 72s 2140
+|align="center"| 54o 2188
+|align="center"| 63s 2220
+|-
+|align="center"| 148
+|align="center"| 63o 2148
+|align="center"| J5o 2148
+|align="center"| 43o 2148
+|align="center"| 95o 2148
+|align="center"| J3o 2148
+|align="center"| J3o 2148
+|align="center"| T4o 2164
+|align="center"| 62s 2196
+|align="center"| 84o 2244
+|-
+|align="center"| 149
+|align="center"| J5o 2172
+|align="center"| J4o 2172
+|align="center"| J4o 2172
+|align="center"| J3o 2172
+|align="center"| T5o 2172
+|align="center"| 64o 2172
+|align="center"| J2o 2188
+|align="center"| 42s 2204
+|align="center"| 92o 2268
+|-
+|align="center"| 150
+|align="center"| 95o 2196
+|align="center"| 95o 2196
+|align="center"| 95o 2196
+|align="center"| 74o 2196
+|align="center"| 53o 2196
+|align="center"| J2o 2196
+|align="center"| 32s 2196
+|align="center"| 64o 2228
+|align="center"| 43s 2276
+|-
+|align="center"| 151
+|align="center"| 52o 2220
+|align="center"| 63o 2220
+|align="center"| J3o 2220
+|align="center"| T5o 2220
+|align="center"| J2o 2220
+|align="center"| T4o 2220
+|align="center"| 64o 2220
+|align="center"| 72s 2236
+|align="center"| 74o 2300
+|-
+|align="center"| 152
+|align="center"| J4o 2244
+|align="center"| J3o 2244
+|align="center"| J2o 2244
+|align="center"| 43o 2244
+|align="center"| 74o 2244
+|align="center"| 74o 2244
+|align="center"| T3o 2244
+|align="center"| T2o 2260
+|align="center"| 72s 2308
+|-
+|align="center"| 153
+|align="center"| 42o 2268
+|align="center"| J2o 2268
+|align="center"| 63o 2268
+|align="center"| J2o 2268
+|align="center"| T4o 2268
+|align="center"| 53o 2268
+|align="center"| 74o 2268
+|align="center"| 74o 2284
+|align="center"| 54o 2332
+|-
+|align="center"| 154
+|align="center"| J3o 2292
+|align="center"| 52o 2292
+|align="center"| T5o 2292
+|align="center"| T4o 2292
+|align="center"| 43o 2292
+|align="center"| T3o 2292
+|align="center"| 84o 2292
+|align="center"| 94o 2308
+|align="center"| 64o 2356
+|-
+|align="center"| 155
+|align="center"| J2o 2316
+|align="center"| T5o 2316
+|align="center"| 52o 2316
+|align="center"| 63o 2316
+|align="center"| T3o 2316
+|align="center"| 84o 2316
+|align="center"| T2o 2316
+|align="center"| 84o 2332
+|align="center"| 52s 2364
+|-
+|align="center"| 156
+|align="center"| 84o 2340
+|align="center"| 84o 2340
+|align="center"| T4o 2340
+|align="center"| T3o 2340
+|align="center"| 84o 2340
+|align="center"| T2o 2340
+|align="center"| 53o 2340
+|align="center"| 32s 2340
+|align="center"| 62s 2372
+|-
+|align="center"| 157
+|align="center"| T5o 2364
+|align="center"| 42o 2364
+|align="center"| 84o 2364
+|align="center"| 84o 2364
+|align="center"| 63o 2364
+|align="center"| 94o 2364
+|align="center"| 94o 2364
+|align="center"| 93o 2364
+|align="center"| 83o 2396
+|-
+|align="center"| 158
+|align="center"| 32o 2388
+|align="center"| T4o 2388
+|align="center"| T3o 2388
+|align="center"| 52o 2388
+|align="center"| T2o 2388
+|align="center"| 43o 2388
+|align="center"| 93o 2388
+|align="center"| 53o 2388
+|align="center"| 82o 2420
+|-
+|align="center"| 159
+|align="center"| T4o 2412
+|align="center"| T3o 2412
+|align="center"| 42o 2412
+|align="center"| T2o 2412
+|align="center"| 94o 2412
+|align="center"| 63o 2412
+|align="center"| 63o 2412
+|align="center"| 92o 2412
+|align="center"| 42s 2428
+|-
+|align="center"| 160
+|align="center"| T3o 2436
+|align="center"| 32o 2436
+|align="center"| T2o 2436
+|align="center"| 94o 2436
+|align="center"| 52o 2436
+|align="center"| 93o 2436
+|align="center"| 43o 2436
+|align="center"| 63o 2436
+|align="center"| 73o 2452
+|-
+|align="center"| 161
+|align="center"| 73o 2460
+|align="center"| T2o 2460
+|align="center"| 73o 2460
+|align="center"| 42o 2460
+|align="center"| 93o 2460
+|align="center"| 73o 2460
+|align="center"| 92o 2460
+|align="center"| 43o 2460
+|align="center"| 53o 2476
+|-
+|align="center"| 162
+|align="center"| T2o 2484
+|align="center"| 73o 2484
+|align="center"| 94o 2484
+|align="center"| 73o 2484
+|align="center"| 73o 2484
+|align="center"| 92o 2484
+|align="center"| 73o 2484
+|align="center"| 73o 2484
+|align="center"| 63o 2500
+|-
+|align="center"| 163
+|align="center"| 62o 2508
+|align="center"| 94o 2508
+|align="center"| 32o 2508
+|align="center"| 93o 2508
+|align="center"| 42o 2508
+|align="center"| 52o 2508
+|align="center"| 83o 2508
+|align="center"| 83o 2508
+|align="center"| 32s 2508
+|-
+|align="center"| 164
+|align="center"| 94o 2532
+|align="center"| 62o 2532
+|align="center"| 93o 2532
+|align="center"| 92o 2532
+|align="center"| 92o 2532
+|align="center"| 83o 2532
+|align="center"| 52o 2532
+|align="center"| 82o 2532
+|align="center"| 43o 2532
+|-
+|align="center"| 165
+|align="center"| 93o 2556
+|align="center"| 93o 2556
+|align="center"| 62o 2556
+|align="center"| 32o 2556
+|align="center"| 83o 2556
+|align="center"| 42o 2556
+|align="center"| 82o 2556
+|align="center"| 52o 2556
+|align="center"| 72o 2556
+|-
+|align="center"| 166
+|align="center"| 92o 2580
+|align="center"| 92o 2580
+|align="center"| 92o 2580
+|align="center"| 83o 2580
+|align="center"| 62o 2580
+|align="center"| 82o 2580
+|align="center"| 42o 2580
+|align="center"| 62o 2580
+|align="center"| 52o 2580
+|-
+|align="center"| 167
+|align="center"| 83o 2604
+|align="center"| 83o 2604
+|align="center"| 83o 2604
+|align="center"| 62o 2604
+|align="center"| 32o 2604
+|align="center"| 62o 2604
+|align="center"| 62o 2604
+|align="center"| 42o 2604
+|align="center"| 62o 2604
+|-
+|align="center"| 168
+|align="center"| 82o 2628
+|align="center"| 82o 2628
+|align="center"| 82o 2628
+|align="center"| 82o 2628
+|align="center"| 82o 2628
+|align="center"| 32o 2628
+|align="center"| 72o 2628
+|align="center"| 72o 2628
+|align="center"| 42o 2628
+|-
+|align="center"| 169
+|align="center"| 72o 2652
+|align="center"| 72o 2652
+|align="center"| 72o 2652
+|align="center"| 72o 2652
+|align="center"| 72o 2652
+|align="center"| 72o 2652
+|align="center"| 32o 2652
+|align="center"| 32o 2652
+|align="center"| 32o 2652
+|}
+
+<span id="using-handrank"></span>
+== Using handrank ==
+
+The rank order of hands changes depending on the number of opponents (f$prwin_number_of_oppoents).
+
+From this hand rank table, OpenHoldem will derive the symbols handrank169, handrank1326, handrank2652, handrank1000, and handrankp.
+
+There are two initial methods you can use to leverage these hand rankings in your formula. First, if you want a static rule that will not be affected by folding opponents then you would use this code snippet:
+
+<pre>[ betround==1 &amp;&amp; handrank2652 &lt;= 2652*dealposition/nplayersdealt**2 ]
+</pre>
+Second, if you want a dynamic rule that will be affected by folding opponents then you would use this rule:
+
+<pre>[ betround==1 &amp;&amp; handrank2652 &lt;= 2652*betposition/nplayersplaying**2 ]
+</pre>
+The table above also flags “good” hands with leading and trailing asterisks. The function used to determine the left asterisk is:
+
+<pre>handrank2652 &lt;= 2652/nplayersdealt
+</pre>
+And the function used for the right asterisk is:
+
+<pre>handrank2652 &lt;= 2652 * (1.0 - e**(ln(0.500)/nopponents))
+</pre>
+The right asterisk is the point where the probability that all opponent hands are worse becomes 50% or more.

@@ -1,0 +1,114 @@
+<span id="rankbits-explained"></span>
+= Rankbits explained =
+
+OpenHoldem uses the following method to classify a group of cards according to rank within a single value. Note that if an ace is present then both the 14 bit and the 1 bit will be set.
+
+[[rankbits.png|Rank bits]]
+
+{|
+! Bit
+! Meaning
+!align="right"| Decimal value
+|-
+|
+| not used
+|align="right"| 32768
+|-
+|
+| Ace (high)
+|align="right"| 16384
+|-
+|
+| King
+|align="right"| 8192
+|-
+|
+| Queen
+|align="right"| 4096
+|-
+|
+| Jack
+|align="right"| 2048
+|-
+|
+| Ten
+|align="right"| 1024
+|-
+|
+|
+|align="right"| 512
+|-
+|
+|
+|align="right"| 256
+|-
+|
+|
+|align="right"| 126
+|-
+|
+|
+|align="right"| 64
+|-
+|
+|
+|align="right"| 32
+|-
+|
+|
+|align="right"| 16
+|-
+|
+|
+|align="right"| 8
+|-
+|
+|
+|align="right"| 4
+|-
+|
+| Ace (low)
+|align="right"| 2
+|-
+|
+| not used
+|align="right"| 1
+|}
+
+[[rankbits_manualmode.png|image]]
+
+In this example rankbits is 20518 (decimal), which is 0b101000000100110 (binary)
+
+<pre>101000000100110
+A-Q------5--2A-
+</pre>
+A quick calculation will verify that 20518 is the sum of the card-values in the table above:
+
+{|
+! Ace (high)
+!align="right"| 16384
+|-
+| Queen
+|align="right"| 4096
+|-
+| Five
+|align="right"| 32
+|-
+| Two
+|align="right"| 4
+|-
+| Ace (low)
+|align="right"| 2
+|-
+| rankbits (sum)
+|align="right"| 20518
+|}
+
+Now a quick check, if an ace is on the board:
+
+<pre>##f$ace_on_the_board##
+(rankbitscommon &amp; 0x4000) != 0
+</pre>
+This code will just execute a bit-wise AND-operation of the ACE-high-bit and then check if the result is non-zero, i.e ace present. 0x4000 is the hexadecimal representation of 0b0010000000000000, that’s just more easy to write and read than plain binary, and very easy to transform.
+
+If you have never worked with binary numbers before – don’t get confused. Just try out MicroSofts calculator and select scientif view. Things will become easy.

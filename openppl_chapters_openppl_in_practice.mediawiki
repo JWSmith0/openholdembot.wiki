@@ -1,0 +1,127 @@
+<span id="openppl-in-practice"></span>
+= OpenPPL In Practice =
+
+If you have read this manual up to this point you have some basic understanding of OpenPPL: syntactical rules, symbols, etc. But the main thing — turning your poker-knowledge into bot-logic — may look like a different kind of beast, if you have no programming experience at all. So let us take some small examples and see how OpenPPL is used in practice.
+
+<span id="folding-trash"></span>
+== Folding Trash ==
+
+<pre>##list_of_biggest_trash##
+    // Trashy hands. 
+    // Never to be played, except we are in the blinds
+    K8s K7s K6s K5s K4s K3s K2s Q7s...
+    K8o ... 32o
+
+##f$preflop##
+    // Make life easy and get rid of the greatest trash
+    WHEN NOT In BigBlind AND list_of_biggest_trash Fold FORCE
+</pre>
+<span id="open-raising-on-the-button"></span>
+== Open-Raising On The Button ==
+
+<pre>WHEN StillToAct = 2 AND Calls = 0 AND Raises = 0
+    WHEN hand$AA OR Hand$KK OR ... RaiseTo 3 FORCE
+</pre>
+<span id="threebetting-a-steal-raiser"></span>
+== Threebetting A Steal-Raiser ==
+
+<pre>// LastRaiserPosition &lt;= 3 means: CO, BU or SB
+WHEN Calls = 0 AND Raises = 1 AND LastRaiserPosition &lt;= 3
+    WHEN AmountToCall &lt;= 3 AND list... RaiseTo 9 FORCE
+</pre>
+<span id="contibetting"></span>
+== Contibetting ==
+
+<pre>##f$flop##
+    WHEN Bets = 0 AND BotIsLastRaiser
+        WHEN Opponents = 1 AND Random &lt; 80 BetHalfPot FORCE
+        WHEN Opponents = 2 AND Position = Last RaiseBy 66% FORCE
+</pre>
+<span id="effective-stacksize"></span>
+== Effective StackSize ==
+
+<pre>##f$EffectiveStacksize##
+    // First orbit preflop only, as it uses MaxStillToActStackSize
+    WHEN StackSize &gt; MaxStillToActStackSize RETURN MaxStillToActStackSize FORCE
+    WHEN Others RETURN StackSize FORCE
+</pre>
+<span id="pushfolding-in-a-sng"></span>
+== Push/Folding In A SNG ==
+
+<pre>// Going into push-fold-mode when stacksizes are small
+// But be careful!
+// We don't want to push loosely if something is wrong with the stacksize,
+// e.g. because the table was occluded, so we check, if it is non-zero.
+WHEN EffectiveStacksize &gt; 0 AND EffectiveStacksize &lt;= 13
+    WHEN Calls = 0 AND Raises = 0 AND (Hand$... RaiseMax FORCE
+</pre>
+<span id="detecting-a-limp-raise"></span>
+== Detecting A Limp-Raise ==
+
+<pre>// First action preflop
+WHEN BotsActionsOnThisRound = 0 AND Calls &gt;= 1 AND Raises = 0  
+    // FirstCallerPosition is limited to first orbit preflop only,
+    // so we remember it, making use of advanced memory symbols
+    WHEN Others me_st_MemFirstCallerPosition_FirstCallerPosition
+    // Then continue with normal bot-logic
+    ....
+
+// After that we can detect a limp-raise like that
+// (assuming, there are no other raisers in the pot)
+WHEN LastRaiserPosition = me_re_MemFirstCallerPosition ...
+</pre>
+<span id="counting-outs"></span>
+== Counting Outs ==
+
+<pre>##f$MySimpleOutsCounter##
+    WHEN (HaveNutFlushDraw AND HaveNutStraightDraw)
+        // We already have 9 + 8 - 2 duplicates
+        // Plus up to 6 undiscounted outs for Overcards
+        // but some may be already counted for the flush
+        // (if we want to make it extra good, we should check the colours
+        // of our hole cards with OpenHoldems symbols $$ps0 and $$ps1)
+        // The others should be discounted a bit
+        WHEN (Overcards = 2) RETURN 18 FORCE
+        WHEN (Overcards = 1) RETURN 16.5 FORCE
+        WHEN (Overcards = 0) RETURN 15 FORCE
+    WHEN (HaveNutFlushDraw) // AND NOT HaveNutStraightDraw
+        WHEN (HaveInsideStraightDraw AND Overcards = 2)... 
+    ...
+</pre>
+<span id="calling-according-to-odds-and-outs"></span>
+== Calling According To Odds And Outs ==
+
+<pre>##f$CardsLeft##
+    WHEN betround = 2 RETURN 47 FORCE
+    WHEN betround = 3 RETURN 46 FORCE
+    // Drawing at other betrounds doesn't make much sense
+    WHEN Others RETURN -1 FORCE
+
+WHEN AmountToCall / (AmountToCall + PotSize) &gt; f$Outs / f$CardsLeft Call FORCE
+</pre>
+<span id="playing-fit-or-fold-multiway"></span>
+== Playing Fit-Or-Fold Multiway ==
+
+<pre>##f$HaveStrongDraw##
+    WHEN HaveStraightDraw OR HaveFlushDraw RETURN true FORCE
+    WHEN HaveInsideStraightDraw AND Overcards = 2 RETURN true FORCE
+
+##f$HaveTopPairOrBetter##
+    WHEN HaveTopPair RETURN true FORCE
+    WHEN HaveOverPair RETURN true FORCE
+    WHEN HaveBestOverpairOrBetter RETURN true FORCE
+
+##f$flop##
+WHEN Opponents &gt;= 3 AND NOT (f$HaveTopPairOrBetter OR f$HaveStrongDraw)
+    WHEN AmountToCall = 0 Check FORCE
+</pre>
+<span id="closing-the-tables"></span>
+== Closing The Tables ==
+
+<pre>##f$leave##
+WHEN issittingout
+     AND elapsedauto &gt; 300   // 5 minutes without action
+     AND nopponentsseated &lt; 4
+  RETURN true FORCE  
+</pre>
+''Now it’s up to you. Let the fun begin!''

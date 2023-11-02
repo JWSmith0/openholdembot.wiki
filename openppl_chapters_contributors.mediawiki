@@ -1,0 +1,56 @@
+<span id="thank-you"></span>
+= Thank You! =
+
+A big ''“thank you!''” goes to everybody, who helped us to create OpenPPL and this document:
+
+{|
+| * Amstad<br />
+* Bob4567<br />
+* CakeWalk<br />
+* ChuckNeverMuck<br />
+* CoolBotMe123<br />
+* CrumbleSunday<br />
+* Chucksta<br />
+* Dr.Kaktuz<br />
+* Efu<br />
+* Fn101<br />
+* Gecko<br />
+* JConner<br />
+* Johnny<br />
+* JokeDoke<br />
+* KaeKruse<br />
+* Kyo<br />
+* Lavezzi<br />
+* Mariano268<br />
+* MerzkiyTipon<br />
+* Morello<br />
+* MrRuder<br />
+* Narfal<br />
+* Nik0<br />
+* NPNG<br />
+* PastorPoker<br />
+* Poker_Dog<br />
+* Postenjak<br />
+* Qwerty<br />
+* Rambam<br />
+* Relhby<br />
+* R2D2<br />
+* Salem<br />
+* Satanikut<br />
+* Stangelnator<br />
+* SteveG1963<br />
+* Strikles<br />
+* SuperBlak<br />
+* TheHighFish<br />
+* ThemAndMe<br />
+* Trish<br />
+* Want2Learn<br />
+* Zolp
+| o0.5<br />
+<br />
+[[flowers.png|image]]
+|}
+
+and to everybody we have forgotten. Without your help it would not have been possible to create this manual.
+
+Please contact us at www.maxinmontreal.com/forums, if you miss your name on the list.

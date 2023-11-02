@@ -1,0 +1,31 @@
+<span id="advanced-topics"></span>
+= Advanced Topics =
+
+* [[openholdem_chapters_automation_automation_title|Automation]]
+** [[openholdem_chapters_automation_automation|Automation]]
+** [[openholdem_chapters_automation_planning_a_hopper|Planning a hopper]]
+** [[openholdem_chapters_automation_autoit|AutoIT - the Language of Choice]]
+** [[openholdem_chapters_automation_scout|Scout - an open-source Hopper]]
+** [[openholdem_chapters_automation_avoidraceconditions|Avoid Race Conditions]]
+** [[openholdem_chapters_automation_settingprocesscpuafinity|Setting Process CPU Afinity]]
+** [[openholdem_chapters_automation_setting_windows_classic_theme|Setting Windows Classic Theme]]
+** [[openholdem_chapters_automation_rebuys|Rebuys]]
+** [[openholdem_chapters_automation_handling_popup_windows|Handling Popup Windows]]
+** [[openholdem_chapters_automation_table_changes_in_tournaments|Table Changes in MTTs]]
+* [[openholdem_chapters_stealth_stealth_title|Stealth]]
+** [[openholdem_chapters_stealth_stealth|Stealth]]
+** [[openholdem_chapters_stealth_your_worst_enemy|Your worst Enemy]]
+** [[openholdem_chapters_stealth_colour_coded_pokersites|Casino Security Levels]]
+** [[openholdem_chapters_stealth_the_grand_plan|The Grand Plan]]
+** Single System Configuration
+*** [[openholdem_chapters_stealth_singlesystemconfiguration|Single System Configuration]]
+*** [[openholdem_chapters_stealth_casinosoftware|Casino Software]]
+*** [[openholdem_chapters_stealth_ninjafolders|Ninja Setup]]
+*** [[openholdem_chapters_stealth_obscurepreferences|Stealth Preferences]]
+*** [[openholdem_chapters_stealth_registry|Ini-Files and Registry]]
+*** [[openholdem_chapters_stealth_rootkits|Rootkits]]
+** Dual System Configuration
+*** [[openholdem_chapters_stealth_dualsystemconfiguration|Dual System Configuration]]
+*** [[openholdem_chapters_stealth_vmware|Virtualization]]
+*** [[openholdem_chapters_stealth_bring|Bring]]
+

@@ -1,0 +1,11 @@
+<span id="dll"></span>
+= DLL =
+
+* [[openholdem_chapters_dll_dll|User-DLL]]
+* DLL-Tutorial
+** [[openholdem_chapters_dll_tutorial_part_a_compiling_the_first_dll|Compiling the first DLL]]
+** [[openholdem_chapters_dll_tutorial_part_b_basic_overview|Basic Overview over the DLL Structure and Examples]]
+** [[openholdem_chapters_dll_tutorial_part_c_setting_up_ohf_for_dll|Setting up the *.ohf File for DLL Use]]
+** [[openholdem_chapters_dll_tutorial_part_d_a_basic_preflop_bot|A basic preflop for deep stack NL]]
+** [[openholdem_chapters_dll_tutorial_part_e_using_prw1326|Using prw1326]]
+

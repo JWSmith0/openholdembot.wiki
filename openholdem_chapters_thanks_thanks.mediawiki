@@ -1,0 +1,260 @@
+<span id="thank-you"></span>
+= Thank You! =
+
+A big ''“thank you!''” goes to everybody, who helped us to create the OpenHoldem software suite and this document:
+
+{|
+| * AgEmAniaC<br />
+* Aiku<br />
+* Aintnosunshine<br />
+* AlexTheKing88<br />
+* AlCapowned<br />
+* AleX-YaR<br />
+* Amstad<br />
+* AndreGoose<br />
+* Andrewex<br />
+* Angelus<br />
+* Anon<br />
+* Ares®<br />
+* Azure<br />
+* B57inept<br />
+* BadHabit<br />
+* Barthens<br />
+* BBUK<br />
+* Bender<br />
+* Beutel<br />
+* Bibi34<br />
+* BillW<br />
+* BillyJohn12<br />
+* Bitsy<br />
+* Blacktie<br />
+* Bo858585<br />
+* Bob<br />
+* Bob4567<br />
+* Booster<br />
+* BotForSale<br />
+* Bozo<br />
+* Brdhse1<br />
+* BruceLee<br />
+* BuckyBall<br />
+* Brass Knuckles<br />
+* Buchas<br />
+* CakeWalk<br />
+* Chillit<br />
+* ChuckNeverMuck<br />
+* Chucksta<br />
+* CiderTime<br />
+* Cold12zera<br />
+* CoolBotMe123<br />
+* CrumbleSunday<br />
+* Daniel<br />
+* DanUtzz<br />
+* Darkmund<br />
+* Davagin<br />
+* Demonthus<br />
+* DevBot<br />
+* Dimonstrik<br />
+* Dipitlow<br />
+* Djoca<br />
+* Dolar<br />
+* DonkeyKong101<br />
+* DoyBrungSong<br />
+* Dr.Kaktuz<br />
+* Eagle_1<br />
+* Eden<br />
+* EezyMoney123<br />
+* Efu<br />
+* ElKid<br />
+* Epo<br />
+* Ess5<br />
+* Fasenderos<br />
+* Ferfran<br />
+* FK1<br />
+* FLBotter<br />
+* Fn101<br />
+* Folder<br />
+* FpTrader<br />
+* FqFq<br />
+* Friday<br />
+* FunnyDwag<br />
+* Gabber2k<br />
+* Ganadai<br />
+* Gecko<br />
+* Gonhilda<br />
+* GoodMood<br />
+* Goran123<br />
+* Gratiszzzz<br />
+* Gtwhat<br />
+* Gunfadoso<br />
+* GUI<br />
+* Guysmo<br />
+* Hapil<br />
+* Hugo1<br />
+* Humanista<br />
+* Invader11<br />
+* Jabsacyomama<br />
+* JConner<br />
+* Jesus (our internet friend)<br />
+* Jesus (the real one)<br />
+* JMonderson<br />
+* Joe1111<br />
+* JohnNash<br />
+* Johnny<br />
+* JokeDoke<br />
+* JPHol123<br />
+* JumpingFences<br />
+* KaeKruse<br />
+* Kake118<br />
+* Karamba1<br />
+* Kata<br />
+* KiddPoker<br />
+* KindBot<br />
+* Kkfc<br />
+* Knightsaces<br />
+* Krishot<br />
+* KTrader<br />
+* Kyo<br />
+* Lavezzi<br />
+* LeftOver<br />
+* Lucky8<br />
+* Macedoniantree<br />
+* Mad4IT<br />
+* Maniaco<br />
+* Marchigno<br />
+* Mariano268<br />
+* MarlboroKid<br />
+* Marquitos<br />
+* MasterNe<br />
+* Matrix<br />
+* Maverick<br />
+* MaxInMontreal<br />
+* MerzkiyTipon<br />
+* Mib92<br />
+* Micro111<br />
+* Mike<br />
+* Mjoe2<br />
+* Moby<br />
+* Morello<br />
+* Mossel<br />
+* ot_real<br />
+* MrEquity<br />
+* MrMosti<br />
+* MrRuder<br />
+* MustBeatIt<br />
+* N4rk0<br />
+* Nahman<br />
+* Narfal<br />
+* NewBot<br />
+* Ngels<br />
+* Nick Coldhand<br />
+* Nick Perry<br />
+* Nik0<br />
+* NoDBerrHyPn0<br />
+* Nomade<br />
+* Noobwithquestions<br />
+* NPNG<br />
+* OpaDorens<br />
+* OpenGeek<br />
+* OpenHoldem<br />
+* OpenHoldemAli<br />
+* Oscar<br />
+* Papa05<br />
+* PastorPoker<br />
+* Pawko<br />
+* Ppbcon<br />
+* Pete<br />
+* Pingvvino<br />
+* Pippo21<br />
+* PkrBot<br />
+* Plutus<br />
+* Pobar<br />
+* Pokerage<br />
+* Poker_Dog / TheWhopper<br />
+* PokerKid<br />
+* pokerweeny<br />
+* Postenjak<br />
+* Projecthpdv2<br />
+* PoundSand<br />
+* PyBotter666<br />
+* QuiqSilver<br />
+* Qwerty<br />
+* R2D2<br />
+* Radi8tor<br />
+* Rambam<br />
+* Relhby<br />
+* RISA<br />
+* Rominus<br />
+* Rumburak<br />
+* Ryuk33<br />
+* Sagan<br />
+* Salem<br />
+* SamFisher<br />
+* Satanikut<br />
+* Shank_17<br />
+* SingleMalt<br />
+* Skyzzo<br />
+* Sloboz<br />
+* SmartBet<br />
+* Smuroff<br />
+* SNGChamp<br />
+* Spektre<br />
+* Spew<br />
+* Spud<br />
+* StangelNator<br />
+* Stars83<br />
+* SteveG1963<br />
+* Stout-man<br />
+* Strikles<br />
+* Sturmzealot<br />
+* SuperBlak<br />
+* SuperTramp<br />
+* SweetPork<br />
+* Tabo_ger<br />
+* Tammelinn<br />
+* Termitapalahermita<br />
+* TheHighFish<br />
+* ThemAndMe<br />
+* Thisv8guy<br />
+* Tinkerer<br />
+* Tobag<br />
+* Tobiabus<br />
+* Todamach<br />
+* Topic7<br />
+* Triple<br />
+* TripleSeven<br />
+* Trisem<br />
+* Trish<br />
+* Trom<br />
+* TT_83<br />
+* Ukawtf<br />
+* Up_Urself<br />
+* USBFreak<br />
+* VaDe<br />
+* ValueBotty<br />
+* Vasyatko<br />
+* Vlad2048<br />
+* Want2Learn<br />
+* WantPlayPoker<br />
+* WaveLen<br />
+* WetOphelia<br />
+* Winlo<br />
+* Winngy<br />
+* Xtions<br />
+* Yep<br />
+* ZeeZooLaa<br />
+* ZeuZDK<br />
+* Zippy<br />
+* Zolp<br />
+* ZomBee<br />
+* ZooBoy
+|align="center"| [[flowers.png|image]]
+|}
+
+{|
+|align="center"|
+|align="center"|
+|}
+
+and to everybody we have forgotten. Without your help OpenHoldem and this manual would be incomplete.
+
+Please contact us at www.maxinmontreal.com/forums, if you miss your name on the list.

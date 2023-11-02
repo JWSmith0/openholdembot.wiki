@@ -1,0 +1,2 @@
+<span id="how-openholdem-works"></span>
+= How OpenHoldem works =

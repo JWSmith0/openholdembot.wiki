@@ -1,0 +1,7 @@
+<span id="extensions"></span>
+= Extensions =
+
+* [[openholdem_chapters_extensions_mousedll|Mouse-DLL]]
+* [[openholdem_chapters_extensions_keyboarddll|KeyBoard-DLL]]
+* [[openholdem_chapters_extensions_pokertracker_query_definitions_dll|PokerTracker-Query-Definitions-DLL]]
+* [[openholdem_chapters_chat_chat|Chat]]

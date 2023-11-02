@@ -1,0 +1,22 @@
+<span id="the-bot-logic"></span>
+= The Bot-Logic =
+
+* [[openholdem_chapters_symbols_builtin_symbols|Built-in Symbols]]
+** [[openholdem_chapters_symbols_symbols|Symbols]]
+** [[openholdem_chapters_symbols_multiplexer|The Multiplexer-Engine]]
+** [[openholdem_chapters_symbols_symbols_pokertracker|Symbols (Poker Tracker 4]]
+** [[openholdem_chapters_handrank_handrank|Starting Hand Ranking]]
+* [[openholdem_chapters_oh_script_oh_script_title|OH-Script]]
+** [[openholdem_chapters_oh_script_oh_script_syntax|Syntax]]
+** [[openholdem_chapters_handlists_handlists|Hand Lists]]
+* [[openholdem_chapters_oh_script_explained_oh_script_explained|OH-Script explained]]
+** [[openholdem_chapters_oh_script_explained_prwin_and_versus|PrWin and Versus]]
+** [[openholdem_chapters_oh_script_explained_iterations_and_standard_deviations|Iterations and Standard Deviations for PrWin]]
+** [[openholdem_chapters_oh_script_explained_icm_explained|ICM - The Independent Chip Model]]
+** [[openholdem_chapters_oh_script_explained_pokerval_explained|Pokerval explained]]
+** [[openholdem_chapters_memory_symbols_memory_symbols|Memory Symbols]]
+** [[openholdem_chapters_oh_script_explained_rankbits_explained|Rankbits]]
+* Winngys Hand Strength Library
+** [[openholdem_chapters_oh_script_explained_handstrength_library|Handstrength Symbols]]
+** [[openholdem_chapters_symbols_myhand_explained|MyHand explained]]
+

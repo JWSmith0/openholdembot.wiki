@@ -1,0 +1,32 @@
+<span id="table-maps"></span>
+= Table Maps =
+
+* [[openholdem_chapters_tablemaps_tablemap_title|Introduction]]
+** [[openholdem_chapters_tablemaps_tablemap|Creating a Table Map]]
+** [[openholdem_chapters_tablemaps_connectopenscrapetothetable|Connecting OpenScrape to the Table]]
+** [[openholdem_chapters_tablemaps_familiarizingwithopenscrape|Familiarizing yourself with OpenScrape]]
+* [[openholdem_chapters_scraping_in_practice_scraping_in_practice_title|Scraping in Practice]]
+** [[openholdem_chapters_scraping_in_practice_seated_active_playing|Seated, active, playing]]
+** [[openholdem_chapters_scraping_in_practice_starting_a_new_map|Starting a new Map]]
+** [[openholdem_chapters_scraping_in_practice_getting_started|Getting started]]
+** [[openholdem_chapters_scraping_in_practice_hashing_images|Hashing Images]]
+** [[openholdem_chapters_scraping_in_practice_fontcollectingexample|Collecting Fonts]]
+** [[openholdem_chapters_scraping_in_practice_howtocreateatablemap|How to create a Table Map]]
+** [[openholdem_chapters_scraping_in_practice_interface_buttons_explained|Interface-Buttons explained]]
+** [[openholdem_chapters_scraping_in_practice_interpreting_titletext|Interpreting Titletext]]
+* [[openholdem_chapters_expert_tricks_expert_tricks_title|Expert Tricks]]
+** [[openholdem_chapters_expert_tricks_scraping_10_as_ten|Scraping &quot;10&quot; as T]]
+** [[openholdem_chapters_scraping_in_practice_scraping_dollars_and_cents|Scraping Cents and Dollars]]
+** [[openholdem_chapters_expert_tricks_scraping_non_standard_titles|Scraping non-standard Titles]]
+** [[openholdem_chapters_scraping_in_practice_setting_the_game-type_to_nolimit|Defining the Game-Type]]
+** [[openholdem_chapters_expert_tricks_scraping_fonts_which_are_glued_together|Scraping Fonts which are glued together]]
+** [[openholdem_chapters_expert_tricks_scraping_blinkiung_fonts_and_nameplates|Scraping blinking Fonts and Nameplates]]
+* Technical Reference
+** [[openholdem_chapters_tablemaps_sizerecords|Size Records]]
+** [[openholdem_chapters_tablemaps_regionrecords|Region Records]]
+** [[openholdem_chapters_tablemaps_symbolrecords|Symbol Records]]
+** [[openholdem_chapters_tablemaps_fontrecords|Font Records]]
+** [[openholdem_chapters_tablemaps_hashpointrecords|Hash Point Records]]
+** [[openholdem_chapters_tablemaps_hashrecords|Hash Records]]
+** [[openholdem_chapters_tablemaps_imagerecords|Image Records]]
+

@@ -1,0 +1,16 @@
+<span id="openppl-symbols"></span>
+= OpenPPL Symbols =
+
+Below you find a list of OpenPPL symbols. They are part of the OpenPPL function-library, which gets loaded automatically when you load OpenHoldem. Most of these symbols work exactly the same way as their PPL counterparts. Only very few differ, mostly for technical reasons, but some of them because we think it is better that way. These differences are documented of course. You will also find some new symbols, that are not part of standard PPL; some PokerTracker and stacksize symbols for example. However: we didn’t implement everything that is possible and desireable. More extensions are subject of the next chapter: “Building Symbols On Your Own”. Who knows: if you come up with some good code, reasonable naming and a good description your new symbols might become part of a future OpenPPL-release.
+
+'''Please note that all oPPL symbols are case sensitive'''
+
+* [[openppl_chapters_bettingaction_symbols|Betting-Action Symbols]]
+* [[openppl_chapters_betsizes_and_stacksizes|Betsizes And Stacksizes]]
+* [[openppl_chapters_board_symbols|Board Symbols]]
+* [[openppl_chapters_handstrength_symbols|Handstrength Symbols]]
+* [[openppl_chapters_other_symbols|Other Symbols]]
+* [[openppl_chapters_player_symbols|Player Symbols]]
+* [[openppl_chapters_symbols_pokertracker|PokerTracker Symbols]]    
+* [[openppl_chapters_position_symbols|Position Symbols]]
+* [[openppl_chapters_technical_symbols|Technical Symbols]]
